@@ -1,0 +1,7 @@
+.claude
+.venv
+.bmad-core
+test.py
+history.json
+.env
+__pycache__
